@@ -123,3 +123,59 @@
   font-size: 1rem;
   margin-top: 0;
 }
+
+.registration-info h2 {
+  font-size: clamp(24px, 3.5vw, 36px);
+}
+.registration-info .text-link {
+  margin-top: 8px;
+}
+.league-overview {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.league-overview .league-option {
+  cursor: auto;
+}
+.league-overview .is-selected {
+  border-color: var(--yellow);
+  box-shadow: inset 0 0 0 1px var(--yellow);
+}
+.electric .league-overview .is-selected {
+  border-color: #101611;
+  box-shadow: inset 0 0 0 1px #101611;
+}
+.registration .parking-form {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 24px;
+}
+.parking-email, .parking-payment dt {
+  font-weight: 700;
+}
+.parking-form input[type="email"] {
+  width: min(100%, 26rem);
+  padding: 12px;
+  border: 1px solid #656a57;
+  color: #101611;
+  background: #fff;
+  font: inherit;
+}
+.parking-ticket {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.parking-form .btn {
+  margin-top: 12px;
+}
+.parking-payment {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+.parking-payment dd {
+  margin: 2px 0 0;
+}
