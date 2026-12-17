@@ -62,21 +62,25 @@
 
 .sponsor-logos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(10px, 3vw, 20px);
-  max-width: 720px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 20px);
+  max-width: 1080px;
   margin: 30px 0;
+  padding: 0;
+  list-style: none;
 }
-.sponsor-logos a {
+.sponsor-logos li {
   display: grid;
-  place-items: center;
-  padding: clamp(5px, 2.3vw, 12px);
+  min-width: 0;
   background: #fff;
   border: 1px solid #d7d9ce;
-  border-radius: 6px;
+}
+.sponsor-logos a {
+  display: block;
 }
 .sponsor-logos a:hover {
-  border-color: var(--yellow);
+  outline: 2px solid var(--yellow);
+  outline-offset: -2px;
 }
 .sponsor-logos a:focus-visible {
   outline: 3px solid var(--yellow);
@@ -84,9 +88,17 @@
 }
 .sponsor-logos img {
   display: block;
+  box-sizing: border-box;
   width: 100%;
-  height: clamp(100px, 28vw, 185px);
+  height: clamp(120px, 18vw, 178px);
+  padding: clamp(5px, 1.4vw, 12px);
   object-fit: contain;
+}
+@media (max-width: 800px) {
+  .sponsor-logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 550px) {
+  .sponsor-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 #socials .text-link {
